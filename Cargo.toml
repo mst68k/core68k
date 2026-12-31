@@ -8,7 +8,6 @@ repository = "https://github.com/mst68k/core68k"
 license = "MIT OR Apache-2.0"
 keywords = ["68000", "emulator", "fpu", "m68k", "macintosh"]
 categories = ["emulators", "no-std"]
-publish = false
 
 [package.metadata.docs.rs]
 all-features = true
